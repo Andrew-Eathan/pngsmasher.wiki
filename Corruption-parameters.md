@@ -27,11 +27,11 @@ Positive values for rmin and rmax are how many Y lines the corruption should spa
 If you pass negative values, the property will be set to `height / abs(rmin or rmax)`, where abs = the positive value of a number.  
 For example, a 1000x500 image with `-rmin -5` and `-rmax -2` means `rmin = 500 / 5 = 100`, and `rmax = 500 / 2 = 250`.
 
-| Original | `-regions 3`<br>`-rmin 5` `-rmax 10`<br>+ `-blackbg 1`<br>for visibility | `-regions 32`<br>`-rmin 2` `-rmax 12`<br>+ `-blackbg 1`<br>for visibility | `-regions 4`<br>`-rmin 10` `-rmax 15`<br>+ `-blackbg 1`<br>+ `-crunch 60` |
+| Original | `-regions 3`<br>`-rmin 5` `-rmax 10`<br>+ `+bg`<br>for visibility | `-regions 32`<br>`-rmin 2` `-rmax 12`<br>+ `+bg`<br>for visibility | `-regions 4`<br>`-rmin 10` `-rmax 15`<br>+ `+bg`<br>+ `-crunch 60` |
 | :------: | :--------: | :-----------------: | :---------: |
 | ![eathan](https://user-images.githubusercontent.com/42521608/186766074-cc400495-9510-41d4-afc3-8837fa836e30.png) | ![output](https://user-images.githubusercontent.com/42521608/186766032-b1c6df47-9a54-4d4a-abfa-ae46301e80df.png) | ![output](https://user-images.githubusercontent.com/42521608/186766389-2de08625-b4c0-403c-8979-a8870ffd4834.png) | ![output](https://user-images.githubusercontent.com/42521608/186766876-da7d85e9-59f1-4c8b-b619-8400566eb0a9.png) |
 
-#2: `pngsmasher.cli -input eathan.png -seed 1 -splits 0 -regions 3 -rmin 5 -rmax 10 -crunch 100 -blackbg 1`  
+#2: `pngsmasher.cli -input eathan.png -seed 1 -splits 0 -regions 3 -rmin 5 -rmax 10 -crunch 100 +bg`  
 #3: `pngsmasher.cli -input eathan.png -seed 1 -splits 0 -regions 32 -rmin 2 -rmax 12 -crunch 100 +bg`  
 #4: `pngsmasher.cli -input eathan.png -seed 1 -splits 0 -regions 4 -rmin 10 -rmax 15 -crunch 100 +bg -crunch 60`    
 
