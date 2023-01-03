@@ -52,9 +52,10 @@ You can control `+bg`'s background color with three extra parameters, which all 
 ## int `-bggreen (default 0, 0-255)`
 ## int `-bgblue (default 0, 0-255)`
 
-There's also a fourth parameter that makes it so the background doesn't appear under nearly transparent pixels. This helps avoid flashing imagery in transparent APNGs, and overall helps!
-By default, this is on, and it should only be disabled for very specific purposes.
+There's also a fourth parameter that makes it so the background doesn't appear under nearly transparent pixels:
 ## bool `-/+bgclamp (default true)`
+This helps avoid flashing imagery in transparent APNGs, and overall helps!
+By default, this is on, and it should only be disabled for very specific purposes.
 
 
 | Original | Without `+bg` | `+bg` |
