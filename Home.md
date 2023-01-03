@@ -28,5 +28,5 @@ The wiki shows something like `-/+bg`, but remember that to turn a bool paramete
 The difference between + and - only applies to bools, using + is invalid for other types!
 
 ## Disclaimer
-To be honest, i copy-pasted this wiki from my pngf***er wiki to save time, so some of the examples here may not actually be the same as what pngf***er would output, but the purpose of the examples is to visually show what each parameter does.
+To be honest, i copy-pasted this wiki from my pngf\*\*\*er wiki to save time, so some of the examples here may not actually be the same as what pngf\*\*\*er would output, but the purpose of the examples is to visually show what each parameter does.
 I'll check and update the examples whenever i can!
