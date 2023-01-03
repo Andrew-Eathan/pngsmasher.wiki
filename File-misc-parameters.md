@@ -1,9 +1,9 @@
 These parameters control the file input/output and other special parameters!
 
-# `-input (path)`
+# string `-input (path)`
 Input file path. If a folder is specified, pngsmasher will glitch all of the images in that folder.  
   
-# `-output (path)`  
+# string `-output (path)`  
 Output file path. If a folder is specified, multi-file conversions will be written to it.  
 This parameter has special behavior:
 * If an output path is a folder (no extension) but the input is a file (has extension), the output will be written in the output folder as "output.png".  
