@@ -28,5 +28,5 @@ How many frames per second the APNG should play at. This applies to both animate
 # bool `-/+defaultfpsonbreak (default false)` (needs `-breaks` to work)
 Makes it so that the fps is default when "taking a break" (-breaks), but when not, the fps is set to -fps.  
 
-# bool `-/+nofxonbreak (default false)
+# bool `-/+nofxonbreak (default false)`
 By default, pngsmasher applies contrast, NTSC, and other non-corrupting effects during a break. This option makes frames "on break" to be identical to the input.
