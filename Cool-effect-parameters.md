@@ -95,7 +95,8 @@ This controls how far apart the red and blue chroma abberation channels go "out 
 ***
 ***
   
-`-clamp` is broken for now, not sure what causes it. haven't tested enough, but i think it only breaks when `-mul`, `-div` and/or `-crunch` are used
+`-clamp` is broken for now, not sure what causes it to break
+i haven't tested enough, but i think it only breaks when `-mul`, `-div` and/or `-crunch` are used
 # ~~`-clamp (def. 1, 0 - no, 1 - yes)`~~
 ~~This "localises" the corruption on a transparent image/APNG, ignoring corruption outside the "main area" of the image (unless its pixel delta is >64)  
 Without it, corruption affects the whole image. See the examples below for more information!~~
