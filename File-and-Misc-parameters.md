@@ -9,6 +9,10 @@ This parameter has special behavior:
 * If an output path is a folder (no extension) but the input is a file (has extension), the output will be written in the output folder as "output.png".  
 * If the input path is a folder, -output will direct all of the images to the specified folder.  
 
+# int `-seed (default: random number between 1 and 2147483647)`
+Lets you reuse corruption randomisation!  
+If no seed is specified, a random one is picked. Due to technical reasons, negative seeds are not supported, and they are automatically changed to positive.
+
 # bool `-/+s`
 Short for "silent". If this is on, pngsmasher will write absolutely nothing to stdout/stderr. (the console output)
 
