@@ -23,11 +23,6 @@ This is often useful, because corruption on large, detail-filled images often lo
 
 **Note that both -mul and -div are applied! You can use them like a fraction. `-mul 3 -div 4` resizes the image to ¾ of its original size!**
   
-# int `-seed (default: random number between 1 and 2147483647)`
-Lets you reuse corruption randomisation!  
-If no seed is specified, a random one is picked. Due to technical reasons, negative seeds are not supported, and they are automatically changed to positive.
-
-
 # percent `-crunch (default 100)`
 Resizes image to this percentage in pre-processing, and resizes them back to normal in post-processing, to "crunch" the pixels.  
 This gives a nice, pixel-like effect to the glitching, and it mostly works well with small low-detail images (256x256, 512x512, you get the idea)  
