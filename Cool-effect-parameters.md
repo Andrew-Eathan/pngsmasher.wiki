@@ -13,17 +13,17 @@ Image contrast applied before corruption. 0 is neutral (no change), -1 is the lo
 #4: `node pngfucker.js -input eathan.png -frames 20 -fps 10 -crunch 60 -seed 50 -splits 1 -div 1 +bg -rmin -10 -rmax -8 -contrast -0.5`
 
 
-# `-mul (default 1)`
+# int `-mul (default 1)`
 Multiplies output image size by this value.  
   
-# `-div (default 1)`
+# int `-div (default 1)`
 Divides output image size by this value.  
 This is often useful, because corruption on large, detail-filled images often looks bad.  
 `-div` and `-crunch` is a good combination to make corruption look better!
 
 **Note that both -mul and -div are applied! You can use them like a fraction. `-mul 3 -div 4` resizes the image to ¾ of its original size!**
   
-# `-seed (default: random number between 1 and 2147483647)`
+# int `-seed (default: random number between 1 and 2147483647)`
 Lets you reuse corruption randomisation!  
 If no seed is specified, a random one is picked. Due to technical reasons, negative seeds are not supported, and they are automatically changed to positive.
 
