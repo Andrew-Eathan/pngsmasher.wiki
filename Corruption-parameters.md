@@ -62,7 +62,7 @@ Maximum split start area in height percentage. All splits will not appear lower 
 `-splitmin` being used to only glitch the reflection side of an APNG:
 | Original | Without `-splitmin` | `-splitmin 60` |
 | :------: | :--------: | :---------: |
-| ![apngtest](https://cdn.discordapp.com/attachments/419150279137820673/1012701812836540476/apngtest.png) | ![output](https://cdn.discordapp.com/attachments/419150279137820673/1012701308576338001/output.png) | ![output](https://cdn.discordapp.com/attachments/419150279137820673/1012701229144612924/output.png) |
+| ![apngtest](https://github.com/Andrew-Eathan/pngsmasher/assets/42521608/b4792f21-e128-4a1b-a73d-eca12ad11072) | ![output_0_106](https://github.com/Andrew-Eathan/pngsmasher/assets/42521608/9c220b2b-a1b3-4463-8e27-2bb2364988a5) | ![output_0_108](https://github.com/Andrew-Eathan/pngsmasher/assets/42521608/88c77ce7-ec43-4148-9450-f3b892f9ea1b) |
 
 #2: `pngsmasher.cli -input apngtest.png -seed 2 -splits 2 -regions 0 -crunch 50`  
 #3: `pngsmasher.cli -input apngtest.png -seed 2 -splits 2 -regions 0 -crunch 50 -splitmin 60`
