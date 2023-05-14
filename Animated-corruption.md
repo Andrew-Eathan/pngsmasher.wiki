@@ -9,10 +9,10 @@ This is useful if you want an image to have gaps in between corrupted images, he
 
 | Original | Without `-breaks` | `-breaks 50` |
 | :------: | :---------------: | :----------: |
-| ![original](https://cdn.discordapp.com/attachments/901154533730828328/1012441498308059216/cioss.png) | ![without](https://cdn.discordapp.com/attachments/901154533730828328/1012439303328116847/cioss-prebreaks.png) | ![with](https://cdn.discordapp.com/attachments/901154533730828328/1012439187426918410/cioss-postbreaks.png) |
+| ![original](https://cdn.discordapp.com/attachments/901154533730828328/1012441498308059216/cioss.png) | ![cioss_nobreaks](https://github.com/Andrew-Eathan/pngsmasher/assets/42521608/5d8ea9dc-b285-47e7-899a-67345a92b1f1) | ![cioss_breaks](https://github.com/Andrew-Eathan/pngsmasher/assets/42521608/c7cd847f-e47d-4617-a999-6cd568d0603f) |
 
-#2: `pngsmasher.cli -input cioss.png -frames 30 -fps 10 -crunch 60 -seed 100 -splits 1 -shift -1 -div 1 -blackbg 1 -rmin -10 -rmax -8 -randshift 1`  
-#3: `pngsmasher.cli -input cioss.png -frames 30 -fps 10 -crunch 60 -seed 100 -splits 1 -shift -1 -div 1 -blackbg 1 -rmin -10 -rmax -8 -randshift 1 -breaks 50`
+#2: `pngsmasher.cli -input cioss.png -frames 30 -fps 10 -crunch 60 -seed 100 -splits 1 -shift -1 -div 1 +bg -rmin -10 -rmax -8 -randshift 1`  
+#3: `pngsmasher.cli -input cioss.png -frames 30 -fps 10 -crunch 60 -seed 100 -splits 1 -shift -1 -div 1 +bg -rmin -10 -rmax -8 -randshift 1 -breaks 50`
   
 #
 These 2 parameters let you turn a single-frame PNG into an animated corrupted APNG!  
